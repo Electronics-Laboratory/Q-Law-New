@@ -1,0 +1,6 @@
+{
+  "name": "Q-Law Inc.",
+  "description": "A pioneering research centre dedicated to the intersection of quantum computing, advanced legal frameworks, and digital governance. Engineering the future of global legal systems through algorithmic precision and academic excellence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
